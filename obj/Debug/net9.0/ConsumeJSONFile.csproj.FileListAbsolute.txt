@@ -1,0 +1,15 @@
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\bin\Debug\net9.0\db\employees.json
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\bin\Debug\net9.0\ConsumeJSONFile.exe
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\bin\Debug\net9.0\ConsumeJSONFile.deps.json
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\bin\Debug\net9.0\ConsumeJSONFile.runtimeconfig.json
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\bin\Debug\net9.0\ConsumeJSONFile.dll
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\bin\Debug\net9.0\ConsumeJSONFile.pdb
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.AssemblyInfoInputs.cache
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.AssemblyInfo.cs
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.csproj.CoreCompileInputs.cache
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.dll
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\refint\ConsumeJSONFile.dll
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.pdb
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ConsumeJSONFile.genruntimeconfig.cache
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsumeJSONFile\obj\Debug\net9.0\ref\ConsumeJSONFile.dll
